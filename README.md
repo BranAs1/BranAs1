@@ -1,5 +1,5 @@
 
-# Brandon Suarez
+# Brandon Alexis Suarez
 
 **QA Testing | Desarrollo de Software | SQL | APIs REST**
 
